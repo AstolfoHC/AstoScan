@@ -1,0 +1,7 @@
+First AstoScan release (fork of FairScan 2.5.0):
+- new Material You interface, dynamic color, dark mode
+- document gallery with Room, folders, favorites, search and sorting
+- document editor with page management
+- PDF/PNG/JPEG/ZIP exports with PDF paper options and OCR text layer
+- OCR text extraction and searchable documents
+- fully offline, privacy-first

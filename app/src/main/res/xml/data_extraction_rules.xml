@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+   Data extraction rules for Android 12+.
+   Cloud backup excludes the scanned documents, OCR data and logs.
+   Device-to-device transfer keeps the default behavior (everything is transferred).
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="file" path="documents/" />
+        <exclude domain="file" path="session/" />
+        <exclude domain="file" path="tesseract/" />
+        <exclude domain="file" path="logs.txt" />
+        <exclude domain="database" path="astoscan.db" />
+        <exclude domain="database" path="astoscan.db-shm" />
+        <exclude domain="database" path="astoscan.db-wal" />
+    </cloud-backup>
+</data-extraction-rules>

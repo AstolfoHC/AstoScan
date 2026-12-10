@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+   Backup rules for Android 11 and older.
+   Scanned documents are excluded from cloud backup: they never leave the device
+   through AstoScan, and they should not be silently uploaded by the system either.
+   Device-to-device transfers are still allowed.
+-->
+<full-backup-content>
+    <exclude domain="file" path="documents/" />
+    <exclude domain="file" path="session/" />
+    <exclude domain="file" path="tesseract/" />
+    <exclude domain="file" path="logs.txt" />
+    <exclude domain="database" path="astoscan.db" />
+    <exclude domain="database" path="astoscan.db-shm" />
+    <exclude domain="database" path="astoscan.db-wal" />
+</full-backup-content>

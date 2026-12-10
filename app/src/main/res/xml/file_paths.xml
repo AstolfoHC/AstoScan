@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Generated exports (PDF, PNG, JPEG, ZIP) shared from the cache -->
+    <cache-path
+        name="exports"
+        path="pdfs/" />
+    <!-- Legacy exported files -->
+    <external-path
+        name="external_files"
+        path="." />
+    <!-- Saved documents, for direct sharing of original pages if needed -->
+    <files-path
+        name="documents"
+        path="documents/" />
+    <!-- Source images of an external "scan to PDF" session -->
+    <cache-path
+        name="session_sources"
+        path="sessions/" />
+</paths>

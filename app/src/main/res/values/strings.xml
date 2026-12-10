@@ -1,0 +1,314 @@
+<resources>
+    <!-- Application -->
+    <string name="app_name" translatable="false">AstoScan</string>
+    <string name="app_tagline">Scan your documents privately, right on your device.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_gallery">Gallery</string>
+    <string name="nav_settings">Settings</string>
+    <string name="back">Back</string>
+    <string name="menu">Menu</string>
+    <string name="close">Close</string>
+    <string name="cancel">Cancel</string>
+    <string name="yes">Yes</string>
+    <string name="delete">Delete</string>
+    <string name="rename">Rename</string>
+    <string name="duplicate">Duplicate</string>
+    <string name="share">Share</string>
+    <string name="save">Save</string>
+    <string name="open">Open</string>
+
+    <!-- Home -->
+    <string name="home_scan">Scan</string>
+    <string name="home_resume_scan">Resume scan</string>
+    <string name="home_resume_hint">A scan is in progress</string>
+    <string name="home_recent_documents">Recent documents</string>
+    <string name="home_see_all">See all</string>
+    <string name="home_storage">%1$s used on this device</string>
+    <string name="home_quick_favorites">Favorites</string>
+    <string name="documents_label">Documents</string>
+    <string name="pages_label">Pages</string>
+    <string name="home_quick_folders">Folders</string>
+    <string name="home_empty_title">Your gallery is empty</string>
+    <string name="home_empty_message">Scan your first document. Everything stays on your device.</string>
+    <string name="home_privacy_chip">On-device</string>
+    <string name="home_offline_chip">Works offline</string>
+    <plurals name="home_documents_count">
+        <item quantity="one">%d document</item>
+        <item quantity="other">%d documents</item>
+    </plurals>
+    <plurals name="home_pages_count">
+        <item quantity="one">%d page</item>
+        <item quantity="other">%d pages</item>
+    </plurals>
+
+    <!-- Gallery -->
+    <string name="gallery_search">Search documents</string>
+    <string name="gallery_sort">Sort</string>
+    <string name="gallery_sort_date_desc">Newest first</string>
+    <string name="gallery_sort_date_asc">Oldest first</string>
+    <string name="gallery_sort_name_asc">Name A–Z</string>
+    <string name="gallery_sort_name_desc">Name Z–A</string>
+    <string name="gallery_sort_size_desc">Largest first</string>
+    <string name="gallery_sort_modified_desc">Recently modified</string>
+    <string name="gallery_view_grid">Grid view</string>
+    <string name="gallery_view_list">List view</string>
+    <string name="gallery_favorites">Favorites</string>
+    <string name="gallery_all">All</string>
+    <string name="gallery_no_folder">No folder</string>
+    <string name="gallery_folders">Folders</string>
+    <string name="gallery_new_folder">New folder</string>
+    <string name="gallery_folder_name">Folder name</string>
+    <string name="gallery_rename_folder">Rename folder</string>
+    <string name="gallery_delete_folder">Delete folder</string>
+    <string name="gallery_delete_folder_message">The documents in this folder will be kept in the gallery.</string>
+    <string name="gallery_empty_title">Nothing to show yet</string>
+    <string name="gallery_empty_message">Your scanned documents will appear here.</string>
+    <string name="gallery_no_results">No document matches your search.</string>
+    <string name="gallery_selected">%d selected</string>
+    <string name="gallery_select_all">Select all</string>
+    <string name="gallery_add_favorite">Add to favorites</string>
+    <string name="gallery_remove_favorite">Remove from favorites</string>
+    <string name="gallery_move_to_folder">Move to folder</string>
+    <string name="favorite_add_or_remove">Favorite</string>
+    <string name="gallery_move_done">Documents moved</string>
+    <string name="gallery_delete_documents_title">Delete documents?</string>
+    <string name="gallery_delete_documents_message">%d document(s) and all their pages will be permanently deleted.</string>
+    <string name="gallery_deleted">%d document(s) deleted</string>
+    <string name="gallery_duplicated">%d document(s) duplicated</string>
+    <string name="gallery_favorite_added">Added to favorites</string>
+    <string name="gallery_favorite_removed">Removed from favorites</string>
+    <string name="gallery_document_actions">Document actions</string>
+    <string name="gallery_share_document">Share document</string>
+    <string name="gallery_export_document">Export document</string>
+    <string name="gallery_rename_document">Rename document</string>
+    <string name="gallery_document_name">Document name</string>
+    <string name="gallery_delete_document_title">Delete this document?</string>
+    <string name="gallery_delete_document_message">The document and all its pages will be permanently deleted.</string>
+
+    <!-- Document editor -->
+    <string name="editor_new_document">New scan</string>
+    <string name="editor_save_to_gallery">Save to gallery</string>
+    <string name="editor_saved">Saved to gallery</string>
+    <string name="editor_unsaved_changes">Unsaved scan</string>
+    <string name="editor_discard">Discard</string>
+    <string name="editor_discard_title">Discard the current scan?</string>
+    <string name="editor_discard_message">All pages of this scan will be lost.</string>
+    <string name="editor_extract_text">Extract text</string>
+    <string name="editor_add_page">Add page</string>
+    <string name="editor_page_of">Page %1$d of %2$d</string>
+    <string name="editor_document_name">Document name</string>
+    <string name="editor_more_actions">More actions</string>
+
+    <!-- Scanning -->
+    <string name="add_page">Add page</string>
+    <string name="import_photos">Import</string>
+    <string name="finish_scan">Done</string>
+    <string name="camera_permission_rationale">AstoScan needs camera access to scan documents. Captured images stay on this device.</string>
+    <string name="camera_permission_denied">Camera permission was denied</string>
+    <string name="grant_permission">Grant permission</string>
+    <string name="turn_on_torch">Turn on flashlight</string>
+    <string name="turn_off_torch">Turn off flashlight</string>
+    <plurals name="importing_photos">
+        <item quantity="one">Importing 1 photo</item>
+        <item quantity="other">Importing %d photos</item>
+    </plurals>
+    <plurals name="page_count">
+        <item quantity="one">%d page</item>
+        <item quantity="other">%d pages</item>
+    </plurals>
+
+    <!-- Page edition -->
+    <string name="crop">Crop</string>
+    <string name="apply">Apply</string>
+    <string name="rotate_left">Rotate left</string>
+    <string name="rotate_right">Rotate right</string>
+    <string name="delete_page">Delete page</string>
+    <string name="delete_page_warning">Do you want to delete this page?</string>
+    <string name="color_mode">Filter</string>
+    <string name="color_mode_auto">Automatic</string>
+    <string name="color_mode_color">Color</string>
+    <string name="color_mode_grayscale">Grayscale</string>
+    <string name="color_mode_black_and_white">Black &amp; white</string>
+    <string name="color_mode_original">Original</string>
+
+    <!-- Export -->
+    <string name="export">Export</string>
+    <string name="export_title">Export</string>
+    <string name="export_format">Format</string>
+    <string name="export_quality">Quality</string>
+    <string name="export_quality_low">Low</string>
+    <string name="export_quality_balanced">Balanced</string>
+    <string name="export_quality_high">High</string>
+    <string name="export_filename">File name</string>
+    <string name="export_pdf_options">PDF options</string>
+    <string name="export_paper_size">Paper size</string>
+    <string name="export_paper_auto">Automatic</string>
+    <string name="export_paper_a4">A4</string>
+    <string name="export_paper_a5">A5</string>
+    <string name="export_paper_letter">Letter</string>
+    <string name="export_margin">Margin</string>
+    <string name="export_margin_value">%d mm</string>
+    <string name="export_orientation">Orientation</string>
+    <string name="export_portrait">Portrait</string>
+    <string name="export_landscape">Landscape</string>
+    <string name="export_include_ocr">Searchable text (OCR)</string>
+    <string name="export_include_ocr_desc">Adds an invisible text layer when an OCR language is enabled.</string>
+    <string name="export_jpeg_quality">JPEG quality</string>
+    <string name="export_pages">Pages</string>
+    <string name="export_all_pages">All pages</string>
+    <string name="export_custom_pages">Custom</string>
+    <string name="export_choose_pages">Choose pages</string>
+    <string name="export_generate">Generate</string>
+    <string name="export_regenerate">Regenerate</string>
+    <string name="export_generating">Generating export…</string>
+    <string name="export_ready">Export ready</string>
+    <string name="export_progress">%1$d / %2$d pages</string>
+    <string name="export_file_size">File size: %s</string>
+    <string name="export_total_size">Total size: %s</string>
+    <string name="export_saved_to">Saved to %s</string>
+    <string name="export_format_pdf">PDF</string>
+    <string name="export_format_png">PNG</string>
+    <string name="export_format_jpeg">JPEG</string>
+    <string name="export_format_zip">ZIP</string>
+    <string name="export_zip_hint">ZIP archives the page images.</string>
+    <string name="export_multiple_zip_hint">Several documents: everything is packed in a single ZIP archive.</string>
+    <string name="download_dirname">Downloads</string>
+    <string name="storage_permission_denied">Cannot save file: permission was denied</string>
+    <string name="open_file">Open file</string>
+    <string name="share_document">Share document</string>
+    <string name="error_occurred">An error occurred</string>
+    <string name="error_no_app">No app found to open this file</string>
+    <string name="error_save">Failed to save file</string>
+    <string name="error_export_dir_permission_lost">The selected export folder is no longer accessible. Please choose another folder.</string>
+    <string name="error_file_picker_launch" translatable="false">Failed to launch system file picker on this device</string>
+    <string name="error_file_picker_result" translatable="false">Failed to set export directory</string>
+    <string name="error_context_folder">Export folder: %1$s</string>
+    <string name="error_context_provider">Provider: %1$s</string>
+    <string name="unknown_size">Unknown size</string>
+
+    <!-- OCR -->
+    <string name="ocr_title">Recognized text</string>
+    <string name="ocr_extract">Extract text</string>
+    <string name="ocr_extracting">Extracting text…</string>
+    <string name="ocr_empty">No text recognized. Check that an OCR language is enabled and installed.</string>
+    <string name="ocr_copy">Copy text</string>
+    <string name="ocr_copied">Text copied to clipboard</string>
+    <string name="ocr_attach">Attach to document</string>
+    <string name="ocr_attached">Text attached to the document</string>
+    <string name="ocr_no_language">No OCR language enabled. Choose one in Settings.</string>
+    <string name="ocr_progress">%1$d / %2$d pages</string>
+    <string name="ocr_page_header">Page %d</string>
+
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_dynamic_color">Dynamic color</string>
+    <string name="settings_dynamic_color_desc">Use the wallpaper palette on Android 12 and later.</string>
+    <string name="settings_scan">Scanning</string>
+    <string name="settings_default_filter">Default filter</string>
+    <string name="settings_export">Export</string>
+    <string name="settings_export_directory">Export folder</string>
+    <string name="settings_export_folder_permission_lost">Folder access lost</string>
+    <string name="settings_reset_to_default">Reset to default</string>
+    <string name="settings_change_directory">Change folder</string>
+    <string name="settings_export_format">Default format</string>
+    <string name="settings_export_quality">Default quality</string>
+    <string name="settings_pdf_paper_size">PDF paper size</string>
+    <string name="settings_pdf_margin">PDF margin</string>
+    <string name="settings_pdf_landscape">Landscape PDF</string>
+    <string name="settings_include_ocr">Searchable PDF (OCR)</string>
+    <string name="settings_jpeg_quality">JPEG quality</string>
+    <string name="settings_default_filename">Default file name</string>
+    <string name="settings_ocr">Text recognition</string>
+    <string name="settings_ocr_languages">OCR languages</string>
+    <string name="settings_ocr_languages_disabled">Disabled</string>
+    <string name="settings_ocr_languages_installed">Installed</string>
+    <string name="settings_ocr_languages_available">Available languages</string>
+    <string name="settings_ocr_suggested">Suggested</string>
+    <string name="settings_ocr_downloading">Downloading language file</string>
+    <string name="settings_ocr_download_error">Download failed. Check your internet connection and that network access is allowed for this app.</string>
+    <string name="settings_ocr_download_intro">Language files are downloaded from the official Tesseract project. Text recognition remains fully offline.</string>
+    <string name="settings_privacy">Privacy</string>
+    <string name="settings_privacy_summary">All documents are processed and stored on this device. No account, no ads, no tracking, no cloud.</string>
+    <string name="settings_privacy_details">Details</string>
+    <string name="settings_storage_used">Storage used</string>
+    <string name="settings_about">About</string>
+    <string name="settings_about_app">About AstoScan</string>
+    <string name="settings_licenses">Open-source licenses</string>
+    <string name="settings_version">Version</string>
+    <string name="settings_ocr_hint">Downloading a language is the only feature that uses the internet.</string>
+
+    <!-- About -->
+    <string name="about_title">About AstoScan</string>
+    <string name="about_description">AstoScan is a modern, offline-first document scanner built on top of the open-source FairScan project. It adds a document gallery, folders, favorites, an editor and multi-format exports while keeping every page on your device.</string>
+    <string name="about_fork_notice">AstoScan is a modified fork of FairScan, distributed under the GNU GPL v3.0.</string>
+    <string name="about_upstream">Original FairScan project</string>
+    <string name="about_license">License</string>
+    <string name="about_licensed_under">This application is licensed under the GNU General Public License v3.0.</string>
+    <string name="about_libraries">Open-source libraries</string>
+    <string name="about_view_license">View the full license</string>
+    <string name="about_contact">Contact</string>
+    <string name="about_developed_by">Made with care by the AstoScan authors</string>
+
+    <!-- Libraries -->
+    <string name="libraries_title">Open-source libraries</string>
+    <string name="libraries_open_source">Libraries used by AstoScan</string>
+
+    <!-- Resume / current scan -->
+    <string name="scan_current">Current scan</string>
+    <string name="scan_discard_current">Discard the current scan</string>
+    <string name="new_document_warning">The current scan will be lost. Do you want to continue?</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Privacy</string>
+    <string name="privacy_body">AstoScan does not collect, transmit or sell any data. Documents, images and recognized text never leave your device. The app has no account system, no advertising, no tracker and no telemetry. The only optional network access is used to download OCR language files that you explicitly request from the Tesseract project; scanning, editing, exporting and text recognition all work offline.</string>
+    <string name="privacy_permissions">Permissions</string>
+    <string name="privacy_camera_permission">Camera: required to scan documents.</string>
+    <string name="privacy_internet_permission">Internet: only to download OCR language files on request.</string>
+    <string name="privacy_storage_permission">Storage: only on Android 9 and older, to save exported files.</string>
+
+    <!-- Strings inherited from FairScan -->
+    <string name="about">About</string>
+    <string name="black_and_white_jpeg_hint">Black &amp; white pages would be smaller and sharper if exported as PDF.</string>
+    <string name="change_directory">Change folder</string>
+    <string name="clear_text">Clear text</string>
+    <string name="color_mode_default">Default filter</string>
+    <string name="contact">Contact</string>
+    <string name="copied_logs">Logs copied to clipboard</string>
+    <string name="copy_logs">Copy logs</string>
+    <string name="creating_export">Preparing export…</string>
+    <string name="developer">Developer</string>
+    <string name="export_as">Export as %1$s</string>
+    <string name="export_directory">Export folder</string>
+    <string name="export_folder_permission_lost">Folder access lost</string>
+    <string name="file_size">File size: %1$s</string>
+    <string name="file_size_total">Total size: %1$s</string>
+    <string name="filename">Filename</string>
+    <string name="libraries">Libraries</string>
+    <string name="license">License</string>
+    <string name="licensed_under">This application is licensed under the GNU General Public License v3.0.</string>
+    <string name="reset_to_default">Reset to default</string>
+    <string name="scan_new">New Scan</string>
+    <string name="scan_resume">Resume scan</string>
+    <string name="settings_section_ocr">Text recognition</string>
+    <string name="settings_section_scan">Scan</string>
+    <string name="settings_section_export">Export</string>
+    <string name="support">Support</string>
+    <string name="support_last_image">Report a problem with last captured image</string>
+    <string name="text_recognition_disabled">Text recognition: disabled</string>
+    <string name="text_recognition_enabled">Text recognition: enabled</string>
+    <string name="version">Version</string>
+    <string name="view_full_list">View full list</string>
+    <string name="view_the_full_license">View the full license</string>
+    <string name="file_saved_to">%1$s saved to %2$s</string>
+    <plurals name="files_saved_to">
+        <item quantity="one">%1$d file saved to %2$s</item>
+        <item quantity="other">%1$d files saved to %2$s</item>
+    </plurals>
+</resources>

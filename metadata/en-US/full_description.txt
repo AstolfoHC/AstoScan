@@ -1,0 +1,37 @@
+AstoScan is a modern document scanner for Android: scan, organize, edit and export your documents, entirely on your device.
+
+It is a fork of the open-source FairScan project with a new Material You interface and a complete document management experience.
+
+SCAN
+• Automatic document detection and perspective correction
+• Multipage capture, photo import, flash, focus
+• Filters: original, color, grayscale, black and white
+• Manual crop, rotation and page reordering
+
+GALLERY
+• Every scan is saved as a document in a local gallery
+• Grid or list view, search, sorting
+• Folders, favorites, multi-selection
+• Rename, duplicate, share, export, delete
+
+EDIT
+• Page preview, reorder, delete, rotate, re-crop, change filter
+• Add pages to an existing document
+• Original captures are kept so edits remain reversible
+
+EXPORT
+• PDF with A4/A5/Letter/automatic paper, portrait or landscape, margins and optional searchable OCR text layer
+• PNG, JPEG and ZIP page images
+• Quality presets, page selection, custom file name
+• Save via the system file picker or share with any app
+
+TEXT RECOGNITION
+• Offline OCR (Tesseract), many languages, French and English included
+• Copy recognized text or attach it to the document for search
+
+PRIVACY
+• No account, no ads, no tracker, no telemetry, no cloud
+• Internet is only used to download OCR language files on request
+• Camera permission is required for scanning; on Android 9 and below, storage is used to save exports
+
+Open source, licensed under the GNU GPL v3.0.

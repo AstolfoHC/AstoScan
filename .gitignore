@@ -1,0 +1,21 @@
+# Upstream reference checkout, not part of the fork
+fairscan-source/
+
+# Build outputs and local configuration
+local.properties
+.toolchain/
+.gradle/
+.kotlin/
+build/
+*/build/
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# OS files
+.DS_Store

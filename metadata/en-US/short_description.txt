@@ -1,0 +1,1 @@
+Private offline document scanner with gallery and multi-format export

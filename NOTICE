@@ -1,0 +1,36 @@
+AstoScan
+Copyright (C) 2026 The AstoScan authors
+
+This product is a modified fork of FairScan (https://github.com/pynicolas/FairScan),
+Copyright (C) 2025-2026 The FairScan authors, which is licensed under the
+GNU General Public License, version 3.
+
+AstoScan is distributed under the GNU General Public License, version 3 only
+(GPL-3.0-only). You can redistribute it and/or modify it under the terms of that
+license. It is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE. See the LICENSE file for the full text.
+
+Modifications made by the AstoScan authors relative to FairScan:
+- Rebranded the application as AstoScan with a new package (app.astoscan), a new
+  Material 3 identity, themes, colors and launcher icon.
+- Added a persistent document gallery backed by Room, with folders, favorites,
+  search, sorting, multi-selection and batch operations.
+- Added a document editor for saved scans (rename, open, add pages, page
+  operations) and a session/document model on top of FairScan's page session.
+- Added a multi-format export engine: PDF (paper size, orientation, margins,
+  searchable OCR layer), PNG, JPEG and ZIP, including batch and multi-document
+  export, plus Storage Access Framework and Sharesheet integration.
+- Added an OCR text extraction screen with copy and attachment to documents.
+- Rewrote the user interface (home, gallery, settings, export, OCR, about) in
+  Material You / Material 3 with dynamic color.
+
+Files inherited from FairScan keep their original copyright headers. New or
+modified files carry a notice stating that they were modified by the AstoScan
+authors for the AstoScan fork.
+
+The corresponding source code of AstoScan is distributed in this repository.
+
+Segmentation model: the LiteRT document-detection model is downloaded at build
+time from https://github.com/pynicolas/fairscan-segmentation-model, which is
+released under the GNU GPL v3.0.
