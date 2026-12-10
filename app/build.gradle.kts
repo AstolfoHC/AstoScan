@@ -104,10 +104,13 @@ android {
 
     // See https://developer.android.com/build/configure-apk-splits
     val isBuildingBundle = gradle.startParameter.taskNames.any { it.lowercase().contains("bundle") }
+    // ./gradlew :app:assembleRelease -PuniversalApk=true builds a single APK for all ABIs.
+    val isBuildingUniversal =
+        providers.gradleProperty("universalApk").map(String::toBoolean).getOrElse(false)
     splits {
         abi {
             // Disable split ABIs when building appBundle: https://issuetracker.google.com/issues/402800800
-            isEnable = !isBuildingBundle
+            isEnable = !isBuildingBundle && !isBuildingUniversal
             reset()
             include(*abiCodes.keys.toTypedArray())
             isUniversalApk = false
@@ -157,7 +160,7 @@ androidComponents {
             val unsignedSuffix =
                 if (variant.buildType == "release" && !hasSigning) "-UNSIGNED" else ""
             output.outputFileName =
-                "AstoScan-${output.versionName.get()}-${abi}${unsignedSuffix}.apk"
+                "AstoScan-${output.versionName.get()}-${abi ?: "universal"}${unsignedSuffix}.apk"
         }
     }
 }

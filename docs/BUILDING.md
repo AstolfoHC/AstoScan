@@ -42,6 +42,9 @@ echo "sdk.dir=$HOME/Android/Sdk" > local.properties
 
 # Unsigned release APK (requires no signing config)
 ./gradlew :app:assembleRelease
+
+# Universal APK for all ABIs (single file, larger)
+./gradlew :app:assembleRelease -PuniversalApk=true
 ```
 
 Outputs:
